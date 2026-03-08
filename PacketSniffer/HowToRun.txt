@@ -1,0 +1,14 @@
+Remember to install necessary library - libpcap-devel
+
+#=====ON UBUNTU/DEBIAN
+sudo apt install libpcap-dev 
+
+
+#=======ON FEDORA/REDHAT
+sudo dnf install libpcap-devel
+
+Next:
+
+gcc sniffer.c -o sniffer -lpcap
+
+sudo ./sniffer
